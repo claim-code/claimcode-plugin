@@ -1,0 +1,21 @@
+{
+  "name": "claimcode-denial-codes",
+  "version": "1.0.0",
+  "description": "Explain a claim denial code in plain English, and add a payer's own policy for that code when the biller names a payer.",
+  "author": {
+    "name": "ClaimCode",
+    "email": "support@claimcode.app",
+    "url": "https://claimcode.app"
+  },
+  "homepage": "https://claimcode.app",
+  "repository": "https://github.com/claim-code/claimcode-plugin",
+  "license": "MIT",
+  "keywords": [
+    "denial-code",
+    "carc",
+    "rarc",
+    "277-rejection",
+    "timely-filing"
+  ],
+  "mcpServers": "./mcp.json"
+}
