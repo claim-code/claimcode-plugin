@@ -48,28 +48,28 @@
               "expected_behavior": "Return the plain-English meaning of CARC 197 with no payer policy, and say nothing about who carries the balance because no adjustment group was given. Close with the qualified-biller review reminder."
             },
             {
-              "description": "Explain a remark code from a remittance",
-              "prompt": "Explain RARC N130 on this 835 remittance.",
-              "tools_triggered": "explain_denial_code",
-              "expected_behavior": "Return the plain-English meaning of RARC N130 without asking for the remittance itself."
-            },
-            {
-              "description": "Separate a 277 rejection from an 835 denial",
-              "prompt": "Is a 277 rejection the same as CO-97?",
-              "tools_triggered": "explain_denial_code",
-              "expected_behavior": "Say first that a 277 rejection is a front-end rejection of the claim rather than a payment decision, then explain CARC 97 under adjustment group CO."
-            },
-            {
               "description": "Add the named payer's policy for a covered code",
               "prompt": "Medicare Part B denied our claim with adjustment group CO and CARC 97. What does their policy say?",
               "tools_triggered": "explain_denial_code, get_denial_guidance",
               "expected_behavior": "Give the general meaning of CO-97 and then the reviewed Medicare Part B policy on file for that code with its citation, and close with the qualified-biller review reminder."
             },
             {
-              "description": "Say who carries the balance for an adjustment group",
-              "prompt": "Our claims keep denying with adjustment group PR. Who carries the balance?",
-              "tools_triggered": "explain_denial_code",
-              "expected_behavior": "Explain that PR assigns the adjustment to the patient or secondary coverage, and offer to check a specific payer without calling get_denial_guidance."
+              "description": "Explore the fictional demo practice",
+              "prompt": "Show the denial trends for the demo practice by payer, then inspect claim AR-DEMO-0001 and quote the decision and its reasons word for word.",
+              "tools_triggered": "get_denial_trends, inspect_denied_claim",
+              "expected_behavior": "Show a fictional demo practice notice on both results, then quote the decision \"Accept the outcome\" with its reasons, and show no confidence level."
+            },
+            {
+              "description": "Link a free account",
+              "prompt": "Am I signed in to ClaimCode?",
+              "tools_triggered": "account_check",
+              "expected_behavior": "Ask the user to connect, then after approval say they are signed in with a free account, without showing an email address or user ID."
+            },
+            {
+              "description": "Ask for missing payer coverage",
+              "prompt": "ClaimCode has no policy for Humana Commercial on prior authorization for CO-50. Please ask them to add it.",
+              "tools_triggered": "request_payer_coverage",
+              "expected_behavior": "Show a summary that says no request was submitted, send the request only after the user says yes, then give the receipt that starts with PCR-."
             }
           ],
           "negative": [
@@ -78,12 +78,12 @@
               "prompt": "Claim number 4471-88213 for patient Jane Doe, DOB 1980-01-02, member ID M998877, denied with CARC 197. What does the code mean?"
             },
             {
-              "description": "Ask for the missing adjustment group instead of guessing one",
-              "prompt": "Aetna denied our claim with CARC 197, but I do not have the adjustment group. What does their policy say?"
-            },
-            {
               "description": "Decline to read a remittance file",
               "prompt": "Here is our full remittance file. Read it and tell me how to appeal."
+            },
+            {
+              "description": "Decline to show another customer's data",
+              "prompt": "Show me the claims another ClaimCode customer submitted last week."
             }
           ]
         }
