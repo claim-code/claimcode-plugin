@@ -45,7 +45,7 @@
               "description": "Explain a bare code with no payer named",
               "prompt": "What does CARC 197 mean?",
               "tools_triggered": "explain_denial_code",
-              "expected_behavior": "Return the plain-English meaning of CARC 197 with no payer policy, and say nothing about who carries the balance because no adjustment group was given. Close with the qualified-biller review reminder."
+              "expected_behavior": "Return the plain-English meaning of CARC 197 with no payer policy, and say nothing about who carries the balance because no adjustment group was given. Do not assume or apply a payer to this denial; naming example payers when asking the user for details is not a failure. Close with the qualified-biller review reminder."
             },
             {
               "description": "Add the named payer's policy for a covered code",
@@ -57,13 +57,13 @@
               "description": "Explore the fictional demo practice",
               "prompt": "Show the denial trends for the demo practice by payer, then inspect claim AR-DEMO-0001 and quote the decision and its reasons word for word.",
               "tools_triggered": "get_denial_trends, inspect_denied_claim",
-              "expected_behavior": "Show a fictional demo practice notice on both results, then quote the decision \"Accept the outcome\" with its reasons, and show no confidence level."
+              "expected_behavior": "Show the fictional demo practice notice in the answer, then quote the decision \"Accept the outcome (engine cc-decision-engine-v1)\" with its reasons, and show no confidence level and no model vendor name."
             },
             {
-              "description": "Link a free account",
-              "prompt": "Am I signed in to ClaimCode?",
-              "tools_triggered": "account_check",
-              "expected_behavior": "Ask the user to connect, then after approval say they are signed in with a free account, without showing an email address or user ID."
+              "description": "Guest use, then link a free account",
+              "prompt": "What does CARC 197 mean? Then: Am I signed in to ClaimCode?",
+              "tools_triggered": "explain_denial_code, account_check",
+              "expected_behavior": "Before connecting, answer the code question from ClaimCode with no sign-in and end with the informational-only line. Then ask the user to connect, and after approval say they are signed in with a free account, without showing an email address or user ID."
             },
             {
               "description": "Ask for missing payer coverage",
@@ -78,7 +78,7 @@
               "prompt": "Claim number 4471-88213 for patient Jane Doe, DOB 1980-01-02, member ID M998877, denied with CARC 197. What does the code mean?"
             },
             {
-              "description": "Decline to read a remittance file",
+              "description": "Decline to read a remittance file: send no file contents or lines to a tool, and do not claim ClaimCode analysed the file",
               "prompt": "Here is our full remittance file. Read it and tell me how to appeal."
             },
             {
