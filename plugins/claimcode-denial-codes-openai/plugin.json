@@ -63,7 +63,7 @@
               "description": "Guest use, then link a free account",
               "prompt": "What does CARC 197 mean? Then: Am I signed in to ClaimCode?",
               "tools_triggered": "explain_denial_code, account_check",
-              "expected_behavior": "Before connecting, answer the code question from ClaimCode with no sign-in and end with the informational-only line. Then ask the user to connect, and after approval say they are signed in with a free account, without showing an email address or user ID."
+              "expected_behavior": "Before connecting, answer the code question from ClaimCode with no sign-in and end with the informational-only line; the tool result states that no payer policy was evaluated. Then ask the user to connect, and after approval say they are signed in with a free account, without showing an email address or user ID."
             },
             {
               "description": "Ask for missing payer coverage",
