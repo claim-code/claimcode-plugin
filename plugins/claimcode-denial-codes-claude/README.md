@@ -24,7 +24,7 @@ Explain a claim denial code in plain English, and add a payer's own policy for t
 
 - [Privacy policy](https://claimcode.app/legal?tab=privacy-policy)
 - [Terms of service](https://claimcode.app/legal?tab=terms-of-service)
-- Support: support@claimcode.app
+- [Support](https://claimcode.app/support): support@claimcode.app
 
 ## License
 

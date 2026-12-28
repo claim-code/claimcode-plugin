@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "claimcode-denial-codes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Explain a claim denial code in plain English, and add a payer's own policy for that code when the biller names a payer.",
   "author": {
     "name": "ClaimCode",
@@ -27,7 +27,7 @@
         "developerName": "ClaimCode",
         "category": "Productivity",
         "websiteURL": "https://claimcode.app",
-        "supportURL": "mailto:support@claimcode.app",
+        "supportURL": "https://claimcode.app/support",
         "privacyPolicyURL": "https://claimcode.app/legal?tab=privacy-policy",
         "termsOfServiceURL": "https://claimcode.app/legal?tab=terms-of-service",
         "defaultPrompt": [

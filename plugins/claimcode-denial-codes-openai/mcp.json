@@ -8,6 +8,9 @@
         "com.openai": {
           "auth": {
             "type": "mixed",
+            "authorizationUrl": "https://mcp.claimcode.app/authorize",
+            "tokenUrl": "https://mcp.claimcode.app/token",
+            "registrationUrl": "https://mcp.claimcode.app/register",
             "client": {
               "mode": "dcr"
             }
