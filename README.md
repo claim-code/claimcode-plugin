@@ -19,7 +19,7 @@ The connector accepts structured codes only. Do not send patient names, dates of
 
 - Privacy policy: https://claimcode.app/legal?tab=privacy-policy
 - Terms of service: https://claimcode.app/legal?tab=terms-of-service
-- Support: https://claimcode.app/support or support@claimcode.app
+- Support: https://claimcode.app/connector-support or support@claimcode.app
 
 ## License
 

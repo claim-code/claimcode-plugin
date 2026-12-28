@@ -27,7 +27,7 @@
         "developerName": "ClaimCode",
         "category": "Productivity",
         "websiteURL": "https://claimcode.app",
-        "supportURL": "https://claimcode.app/support",
+        "supportURL": "https://claimcode.app/connector-support",
         "privacyPolicyURL": "https://claimcode.app/legal?tab=privacy-policy",
         "termsOfServiceURL": "https://claimcode.app/legal?tab=terms-of-service",
         "defaultPrompt": [
