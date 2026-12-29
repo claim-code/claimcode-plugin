@@ -1,6 +1,6 @@
 {
   "name": "claimcode-denial-codes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Explain a claim denial code in plain English, and add a payer's own policy for that code when the biller names a payer.",
   "author": {
     "name": "ClaimCode",
@@ -10,6 +10,7 @@
   "homepage": "https://claimcode.app",
   "repository": "https://github.com/claim-code/claimcode-plugin",
   "license": "MIT",
+  "privacyPolicyUrl": "https://claimcode.app/legal?tab=privacy-policy",
   "keywords": [
     "denial-code",
     "carc",
